@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "title": "Campus Connect",
+        "description": "University platform",
+        "owner_id": 1
+    },
+    {
+        "id": 2,
+        "title": "Arnold's Portfolio",
+        "description": "A professional personal portfolio website showcasing projects and skills",
+        "owner_id": 2
+    }
+]

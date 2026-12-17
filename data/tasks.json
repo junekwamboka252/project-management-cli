@@ -1,0 +1,21 @@
+[
+    {
+        "id": 1,
+        "title": "Build Authentication Page",
+        "description": "Develop a secure authentication page for Campus Connect",
+        "project_id": 1,
+        "is_complete": true,
+        "contributors": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Build Login Page",
+        "description": "Create a responsive login page for Campus Connect",
+        "project_id": 1,
+        "is_complete": true,
+        "contributors": []
+    }
+]
