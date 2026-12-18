@@ -75,7 +75,7 @@ def main():
     )
     add_task_parser.add_argument("project_id", type=int)
     add_task_parser.add_argument("title")
-    add_project_parser.add_argument("description")
+    add_task_parser.add_argument("description")
 
     # Edit task command
 
@@ -143,17 +143,18 @@ def main():
                 f"[green]Task updated: {task}[/green]"
             )
 
-
-        elif args.command == "edit-task":
-                    task = manager.update_task(
-                        args.task_id,
-                        args.title,
-                        args.description
-                    )
-                    manager.save_data()
-                    console.print(
-                        f"[green]Task updated: {task}[/green]"
-                    )
+        elif args.command == "edit-project":
+            project = manager.update_project(
+                args.project_id,
+                args.title,
+                args.description
+            )
+            manager.save_data()
+            console.print(
+                f"[green]Project updated: {project}[/green]"
+            )
+    
+                    
         elif args.command == "list-projects":
             table = Table(title="Projects")
             table.add_column("ID")
